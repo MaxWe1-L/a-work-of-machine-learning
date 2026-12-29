@@ -1,0 +1,53 @@
+{
+  "feature": {
+    "kind": "hog_color_spatial",
+    "dim": 756,
+    "hog_dim": 324,
+    "color_hist_dim": 48,
+    "spatial_color_dim": 384
+  },
+  "split": {
+    "train": 45000,
+    "val": 5000,
+    "test": 10000,
+    "seed": 42
+  },
+  "models": {
+    "logistic_regression": {
+      "C": 1.0,
+      "max_iter": 1000,
+      "solver": "lbfgs（默认）"
+    },
+    "linear_svm": {
+      "C": 0.1,
+      "tol": 0.01,
+      "max_iter": 2000,
+      "dual": false
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "max_features": "sqrt",
+      "n_jobs": -1
+    },
+    "mlp": {
+      "hidden_layer_sizes": [
+        256,
+        128
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "alpha": 0.0001,
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "max_epochs": 40,
+      "patience": 8,
+      "best_epoch": 4,
+      "best_val_acc": 0.6528
+    },
+    "kmeans": {
+      "pca_components": 50,
+      "n_clusters": 10,
+      "n_init": 10
+    }
+  }
+}

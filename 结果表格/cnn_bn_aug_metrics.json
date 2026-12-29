@@ -1,0 +1,15 @@
+{
+  "mode": "bn_aug",
+  "name_cn": "+BatchNorm+数据增强",
+  "epochs": 15,
+  "best_epoch": 15,
+  "best_val_acc": 0.8104,
+  "test_loss": 0.5582,
+  "test_acc": 0.8091,
+  "macro_precision": 0.8152,
+  "macro_recall": 0.8091,
+  "macro_f1": 0.8097,
+  "weighted_f1": 0.8097,
+  "n_params": 620810,
+  "train_time_s": 546.5
+}

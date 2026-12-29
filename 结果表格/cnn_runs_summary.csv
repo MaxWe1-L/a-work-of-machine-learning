@@ -1,0 +1,5 @@
+﻿mode,name_cn,epochs,best_epoch,best_val_acc,test_acc,macro_precision,macro_recall,macro_f1,n_params,train_time_s
+baseline,基线 CNN,15,9,0.7632,0.7476,0.7567,0.7476,0.7506,620362,419.5
+bn,+BatchNorm,15,13,0.775,0.7723,0.7715,0.7723,0.7696,620810,599.9
+bn_aug,+BatchNorm+数据增强,15,15,0.8104,0.8091,0.8152,0.8091,0.8097,620810,546.5
+optimized,优化后 CNN,25,25,0.8454,0.8418,0.8406,0.8418,0.8408,620810,877.4

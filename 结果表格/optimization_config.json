@@ -1,0 +1,17 @@
+{
+  "baseline_test_acc": 0.6549,
+  "baseline_macro_f1": 0.654,
+  "final_desc": "hidden=(512, 256), alpha=0.01, lr=0.001, batch=256",
+  "final_val_acc": 0.689,
+  "final_best_epoch": 35,
+  "final_test_acc": 0.6828,
+  "final_macro_f1": 0.6818,
+  "final_macro_precision": 0.6814,
+  "final_macro_recall": 0.6828,
+  "best_hidden": "(512, 256)",
+  "best_alpha": 0.01,
+  "best_lr": 0.001,
+  "best_batch": 256,
+  "pca256_explained_var": 0.9138,
+  "total_time_s": 847.6
+}

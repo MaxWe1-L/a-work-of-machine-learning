@@ -1,0 +1,15 @@
+{
+  "mode": "baseline",
+  "name_cn": "基线 CNN",
+  "epochs": 15,
+  "best_epoch": 9,
+  "best_val_acc": 0.7632,
+  "test_loss": 0.8811,
+  "test_acc": 0.7476,
+  "macro_precision": 0.7567,
+  "macro_recall": 0.7476,
+  "macro_f1": 0.7506,
+  "weighted_f1": 0.7506,
+  "n_params": 620362,
+  "train_time_s": 419.5
+}

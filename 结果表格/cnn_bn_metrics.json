@@ -1,0 +1,15 @@
+{
+  "mode": "bn",
+  "name_cn": "+BatchNorm",
+  "epochs": 15,
+  "best_epoch": 13,
+  "best_val_acc": 0.775,
+  "test_loss": 0.8886,
+  "test_acc": 0.7723,
+  "macro_precision": 0.7715,
+  "macro_recall": 0.7723,
+  "macro_f1": 0.7696,
+  "weighted_f1": 0.7696,
+  "n_params": 620810,
+  "train_time_s": 599.9
+}

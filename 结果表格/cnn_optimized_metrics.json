@@ -1,0 +1,15 @@
+{
+  "mode": "optimized",
+  "name_cn": "优化后 CNN",
+  "epochs": 25,
+  "best_epoch": 25,
+  "best_val_acc": 0.8454,
+  "test_loss": 0.5333,
+  "test_acc": 0.8418,
+  "macro_precision": 0.8406,
+  "macro_recall": 0.8418,
+  "macro_f1": 0.8408,
+  "weighted_f1": 0.8408,
+  "n_params": 620810,
+  "train_time_s": 877.4
+}

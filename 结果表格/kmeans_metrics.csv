@@ -1,0 +1,2 @@
+﻿method,pca_components,pca_explained_var,n_clusters,ari,nmi,clustering_acc,purity,silhouette
+PCA(50)+KMeans,50,0.5644,10,0.0835,0.1444,0.2603,0.2682,0.0433
